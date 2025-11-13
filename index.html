@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEATWORK 2: GWA CALCULATOR</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1><span style="font-weight: bolder;">THE</span> Student Grade Calculator</h1>
+
+        <label for="firstname">First Name</label>
+        <input type="text" id="firstname">
+
+        <label for="lastname">Last Name</label>
+        <input type="text" id="lastname">
+        
+        <div class="subject-sections">
+            <div class="subject-column">
+                <div class="subject-box">
+                    <label for="Science_score">Science</label>
+                    <input type="number" id="Science_score" min="0" max="100">
+                </div>
+
+                <div class="subject-box">
+                    <label for="Math_score">Math</label>
+                    <input type="number" id="Math_score" min="0" max="100">
+                </div>
+
+                <div class="subject-box">
+                    <label for="English_score">English</label>
+                    <input type="number" id="English_score" min="0" max="100">
+                </div>
+            </div>
+
+            <div class="subject-column">
+                <div class="subject-box">
+                    <label for="Filipino_score">Filipino</label>
+                    <input type="number" id="Filipino_score" min="0" max="100">
+                </div>
+
+                <div class="subject-box">
+                    <label for="I.C.T_score">I.C.T</label>
+                    <input type="number" id="I.C.T_score" min="0" max="100">
+                </div>
+
+                <div class="subject-box">
+                    <label for="P.E_score">P.E</label>
+                    <input type="number" id="P.E_score" min="0" max="100">
+                </div>
+            </div>
+        </div>
+        <button py-click="general_weight_average">Calculate GWA</button>
+
+        <div id="output"></div>
+    </div>
+
+    <script type="py" src="main.py">
+    </script>
+</body>
+</html>

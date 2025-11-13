@@ -1,0 +1,97 @@
+
+            body {
+                font-family: Arial, sans-serif;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                background-color: #f8f9fa;
+            }
+            .container {
+                background: white;
+                padding: 30px;
+                border-radius: 10px;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+                border: #000000 1px solid;
+                width: auto;
+                text-align: center;
+            }
+            h1 {
+                margin-bottom: 20px;
+                font-size: 20px;
+            }
+            input {
+                width: 100%;
+                padding: 8px;
+                margin: 10px 0;
+                border: 1px solid #000000;
+                border-radius: 5px;
+            }
+            button {
+                width: 100%;
+                padding: 10px;
+                background-color: #ffd900;
+                border: none;
+                color: rgb(0, 0, 0);
+                font-weight: bold;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+            button:hover {
+                background-color: #ffbb00;
+            }
+            #result {
+                margin-top: 15px;
+                font-size: 18px;
+            }
+            .subject-sections {
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+            margin-top: 20px;
+        }
+
+        .subject-column {
+            flex: 1;
+        }
+
+        /* Label + input pair inside a box */
+        .subject-box {
+            display: flex;
+            align-items: center;
+            background: #f8f9fa;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 8px;
+            margin-bottom: 12px;
+        }
+
+        .subject-box label {
+            background: #ffeb3b; /* Yellow background */
+            padding: 6px 10px;
+            border-radius: 5px;
+            font-weight: bold;
+            min-width: 10px;
+            text-align: center;
+            margin-right: 20px;
+        }
+
+        .subject-box input {
+            flex: 1;
+            padding: 6px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            width: 50px;
+        }
+
+        /* Make inputs and labels stack nicely */
+        label, input {
+            display: block;
+            margin-bottom: 10px;
+            width: 100%;
+
+        }
+
+        button {
+            margin-top: 20px;
+        }
